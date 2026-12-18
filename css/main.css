@@ -39,6 +39,23 @@
     border: 4px outset slateblue; /* Just to visualize the element's edge */
     padding: 10px; /* Space inside the border */
 }
+.oraceheaderbox {
+    background-color: wheat;
+    border: 4px outset black; /* Just to visualize the element's edge */
+    background-size: cover;
+    display: flex;
+    justify-content: space-between;
+    /* Optional: Vertically centers items if they have different heights */
+    align-items: center; 
+    /* Optional: Adds space inside the container edges */
+    padding: 0 10px;
+}
+.oracetextcenter {
+    margin: 0px; /* Applies 20px margin to all sides */
+    border: 4px outset slateblue; /* Just to visualize the element's edge */
+    padding: 10px; /* Space inside the border */
+    align-items: center; 
+}
 
 
 
