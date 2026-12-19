@@ -62,6 +62,12 @@
     border: 0px outset black; /* Just to visualize the element's edge */
     padding: 10px; /* Space inside the border */
 }
+.roacebody {
+    margin: 30px; /* Applies 20px margin to all sides */
+    border: 4px outset black; /* Just to visualize the element's edge */
+    padding: 10px; /* Space inside the border */
+    background-color: gold;
+}
 
 
 
