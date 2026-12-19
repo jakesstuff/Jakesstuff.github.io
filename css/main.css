@@ -193,7 +193,7 @@ a.roacebutton1 {
   font-weight: bold;
 }
 a.roacebutton2 {
-  background-color: #3CB371; /* blue background */
+  background-color: #008000; /* blue background */
   color: ivory;              /* color text */
   border: none;              /* Remove default border */
   padding: 15px 32px;        /* Add space around text */
@@ -207,14 +207,14 @@ a.roacebutton2 {
   font-weight: bold;
 }
 a.roacebutton3 {
-  background-color: #6A5ACD; /* blue background */
+  background-color: #008000; /* blue background */
   color: ivory;              /* color text */
   border: none;              /* Remove default border */
-  padding: 65px 45px;        /* Add space around text */
+  padding: 60px 45px;        /* Add space around text */
   text-align: center;
   text-decoration: none;
   display: inline-block;
-  font-size: 25px;
+  font-size: 30px;
   margin: 4px 2px;
   cursor: pointer;           /* Change mouse cursor to a hand */
   border-radius: 8px;        /* Rounded corners */
