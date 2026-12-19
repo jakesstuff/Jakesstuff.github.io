@@ -40,7 +40,7 @@
     padding: 10px; /* Space inside the border */
 }
 .roaceheaderbox {
-    background-color: wheat;
+    background-color: tan;
     border: 4px outset black; /* Just to visualize the element's edge */
     background-size: cover;
     display: flex;
@@ -66,7 +66,7 @@
     margin: 30px; /* Applies 20px margin to all sides */
     border: 4px outset black; /* Just to visualize the element's edge */
     padding: 10px; /* Space inside the border */
-    background-color: gold;
+    background-color: tan;
 }
 
 
