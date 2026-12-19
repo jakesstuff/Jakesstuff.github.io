@@ -47,6 +47,7 @@
     justify-content: center;
     /* Optional: Vertically centers items if they have different heights */
     align-items: center; 
+    text-align: center;
     /* Optional: Adds space inside the container edges */
     padding: 0 0px;
 }
