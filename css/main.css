@@ -181,11 +181,11 @@ a.roacebutton1 {
   background-color: #6A5ACD; /* blue background */
   color: ivory;              /* color text */
   border: none;              /* Remove default border */
-  padding: 8px 18px;        /* Add space around text */
+  padding: 15px 32px;        /* Add space around text */
   text-align: center;
   text-decoration: none;
   display: inline-block;
-  font-size: 14px;
+  font-size: 16px;
   margin: 4px 2px;
   cursor: pointer;           /* Change mouse cursor to a hand */
   border-radius: 8px;        /* Rounded corners */
