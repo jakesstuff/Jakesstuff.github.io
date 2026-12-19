@@ -70,7 +70,7 @@
 }
 .roaceheadlines {
     margin: 0px; /* Applies 20px margin to all sides */
-    border: 4px outset tan; /* Just to visualize the element's edge */
+    border: 4px outset black; /* Just to visualize the element's edge */
     padding: 10px; /* Space inside the border */
 }
 
