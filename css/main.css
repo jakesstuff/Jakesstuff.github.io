@@ -44,7 +44,7 @@
     border: 4px outset black; /* Just to visualize the element's edge */
     background-size: cover;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     /* Optional: Vertically centers items if they have different heights */
     align-items: center; 
     /* Optional: Adds space inside the container edges */
