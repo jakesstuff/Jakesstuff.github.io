@@ -193,7 +193,7 @@ a.roacebutton1 {
   font-weight: bold;
 }
 a.roacebutton2 {
-  background-color: gold; /* blue background */
+  background-color: #FFD700; /* blue background */
   color: ivory;              /* color text */
   border: none;              /* Remove default border */
   padding: 15px 32px;        /* Add space around text */
